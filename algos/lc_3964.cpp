@@ -48,3 +48,8 @@ int main()
 
     return 0;
 }
+
+/*
+THIS DOES HIT TLE ON LC
+O(n^2) SC need to revisit
+*/
