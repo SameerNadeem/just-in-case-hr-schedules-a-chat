@@ -56,6 +56,8 @@ int main()
 
 /*
 
+TC O(n) SC O(1)
+
 fails on RRDD
 i think the edge case is you can have a circle
 when the moves set only consist of RD or UL
